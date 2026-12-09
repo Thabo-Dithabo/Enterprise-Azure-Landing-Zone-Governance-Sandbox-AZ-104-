@@ -1,0 +1,121 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1364.1 642.65" width="1364.1" height="642.65" id="mfea551__root" data-diagram-type="sequence">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge--dashed .m-path,.mercat .m-edge--dashed{stroke-dasharray:5 4}.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-shape-note-fold{fill:none;stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#mfea551__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#mfea551__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-pill-bg:#232323;--m-pill-border:#424242;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#mfea551__root .seq-actor-icon-bg{fill:none;stroke:var(--m-line);stroke-width:1.5px}#mfea551__root .seq-actor-icon-line{fill:none;stroke:var(--m-line);stroke-width:1.5px}#mfea551__root .seq-lifeline&gt;.m-path{fill:none;stroke:var(--m-line);stroke-width:0.75px;stroke-dasharray:6 4}</style>
+  <g class="mercat mercat-sequence">
+    <defs>
+      <marker id="mfea551__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g>
+      <g class="seq-lifeline">
+        <line x1="132.55" y1="92.45" x2="132.55" y2="550.2" class="m-path"/>
+      </g>
+      <g class="seq-lifeline">
+        <line x1="571.95" y1="70" x2="571.95" y2="550.2" class="m-path"/>
+      </g>
+      <g class="seq-lifeline">
+        <line x1="950.66" y1="70" x2="950.66" y2="550.2" class="m-path"/>
+      </g>
+      <g class="seq-lifeline">
+        <line x1="1207.24" y1="70" x2="1207.24" y2="550.2" class="m-path"/>
+      </g>
+      <g class="m-node m-edge" id="mfea551__edge__Admin__ARM__0" data-role="connector">
+        <path d="M 132.55 182.05 L 571.95 182.05" class="m-path" marker-end="url(#mfea551__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="352.25" y="169.9" class="m-label t-edge" text-anchor="middle">Deploy Virtual Network in RG-FINACE-Prod (Missing 'CostCenter' Tag)</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="mfea551__edge__ARM__Policy__0" data-role="connector">
+        <path d="M 571.95 225.35 L 950.66 225.35" class="m-path" marker-end="url(#mfea551__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="761.3" y="213.2" class="m-label t-edge" text-anchor="middle">Evaluate Scope Policies</text>
+        </g>
+      </g>
+      <g class="m-node m-edge m-edge--dashed" id="mfea551__edge__Policy__ARM__0" data-role="connector">
+        <path d="M 950.66 268.65 L 571.95 268.65" class="m-path" marker-end="url(#mfea551__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="761.3" y="256.5" class="m-label t-edge" text-anchor="middle">RequestDisallowedByPolicy (Require 'CostCenter = FIN-101')</text>
+        </g>
+      </g>
+      <g class="m-node m-edge m-edge--dashed" id="mfea551__edge__ARM__Admin__0" data-role="connector">
+        <path d="M 571.95 311.95 L 132.55 311.95" class="m-path" marker-end="url(#mfea551__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="352.25" y="299.8" class="m-label t-edge" text-anchor="middle">❌ Deployment Blocked (HTTP 403 Forbidden)</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="mfea551__edge__Admin__ARM__1" data-role="connector">
+        <path d="M 132.55 387.3 L 571.95 387.3" class="m-path" marker-end="url(#mfea551__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="352.25" y="375.15" class="m-label t-edge" text-anchor="middle">Delete Resource Group 'RG-IT-Shared' (As Subscription Owner)</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="mfea551__edge__ARM__Lock__0" data-role="connector">
+        <path d="M 571.95 430.6 L 1207.24 430.6" class="m-path" marker-end="url(#mfea551__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="761.3" y="418.45" class="m-label t-edge" text-anchor="middle">Check Resource Locks</text>
+        </g>
+      </g>
+      <g class="m-node m-edge m-edge--dashed" id="mfea551__edge__Lock__ARM__0" data-role="connector">
+        <path d="M 1207.24 473.9 L 571.95 473.9" class="m-path" marker-end="url(#mfea551__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="1078.95" y="461.75" class="m-label t-edge" text-anchor="middle">LockActive (CanNotDelete)</text>
+        </g>
+      </g>
+      <g class="m-node m-edge m-edge--dashed" id="mfea551__edge__ARM__Admin__1" data-role="connector">
+        <path d="M 571.95 517.2 L 132.55 517.2" class="m-path" marker-end="url(#mfea551__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="352.25" y="505.05" class="m-label t-edge" text-anchor="middle">❌ Deletion Failed (Lock Overrides Owner RBAC)</text>
+        </g>
+      </g>
+      <g class="m-node m-note m-node--note seq-note" id="mfea551__node__note_5f0" data-role="annotation">
+        <polygon points="404.29,112.45 673.65,112.45 678.91,117.71 678.91,138.75 404.29,138.75" class="m-shape"/>
+        <polyline points="673.65,112.45 673.65,117.71 678.91,117.71" class="m-shape-note-fold"/>
+        <text x="541.6" y="125.6" class="m-label t-edge" text-anchor="middle">Scenario A: Non-Compliant Deployment Test</text>
+      </g>
+      <g class="m-node m-note m-node--note seq-note" id="mfea551__node__note_5f1" data-role="annotation">
+        <polygon points="545.81,325.7 788.71,325.7 793.97,330.96 793.97,352 545.81,352" class="m-shape"/>
+        <polyline points="788.71,325.7 788.71,330.96 793.97,330.96" class="m-shape-note-fold"/>
+        <text x="669.89" y="338.85" class="m-label t-edge" text-anchor="middle">Scenario B: Accidental Deletion Attempt</text>
+      </g>
+      <g class="m-node m-node--actor seq-actor" id="mfea551__node__Admin" data-role="actor">
+        <circle cx="132.55" cy="50" r="13.5" class="m-shape seq-actor-icon-bg"/>
+        <circle cx="132.55" cy="47" r="4.5" class="m-path seq-actor-icon-line"/>
+        <path d="M 122.99 59.53 C 125.18 57.56, 128.65 56, 132.55 56 C 136.45 56, 139.91 57.56, 142.1 59.53" class="m-path seq-actor-icon-line"/>
+        <text x="132.55" y="84" class="m-label t-label" text-anchor="middle">Administrator / Engineer</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor" id="mfea551__node__ARM" data-role="actor">
+        <rect x="461.45" y="30" width="221" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="571.95" y="50" class="m-label t-label" text-anchor="middle">Azure Resource Manager</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor" id="mfea551__node__Policy" data-role="actor">
+        <rect x="860.93" y="30" width="179.46" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="950.66" y="50" class="m-label t-label" text-anchor="middle">Azure Policy Engine</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor" id="mfea551__node__Lock" data-role="actor">
+        <rect x="1080.38" y="30" width="253.71" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="1207.24" y="50" class="m-label t-label" text-anchor="middle">Resource Lock (CanNotDelete)</text>
+      </g>
+      <g class="m-node m-node--actor seq-actor">
+        <circle cx="132.55" cy="570.2" r="13.5" class="m-shape seq-actor-icon-bg"/>
+        <circle cx="132.55" cy="567.2" r="4.5" class="m-path seq-actor-icon-line"/>
+        <path d="M 122.99 579.73 C 125.18 577.76, 128.65 576.2, 132.55 576.2 C 136.45 576.2, 139.91 577.76, 142.1 579.73" class="m-path seq-actor-icon-line"/>
+        <text x="132.55" y="604.2" class="m-label t-label" text-anchor="middle">Administrator / Engineer</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor">
+        <rect x="461.45" y="550.2" width="221" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="571.95" y="570.2" class="m-label t-label" text-anchor="middle">Azure Resource Manager</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor">
+        <rect x="860.93" y="550.2" width="179.46" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="950.66" y="570.2" class="m-label t-label" text-anchor="middle">Azure Policy Engine</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor">
+        <rect x="1080.38" y="550.2" width="253.71" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="1207.24" y="570.2" class="m-label t-label" text-anchor="middle">Resource Lock (CanNotDelete)</text>
+      </g>
+    </g>
+  </g>
+</svg>

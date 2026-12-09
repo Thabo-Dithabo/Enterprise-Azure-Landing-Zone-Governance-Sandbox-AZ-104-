@@ -1,0 +1,107 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 966.18 741.64" width="966.18" height="741.64" id="m155eff__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .m-group .m-shape{fill:var(--m-group-fill);stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-frame{fill:none;stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-header{fill:var(--m-group-hdr)}.mercat .m-group .m-label{fill:var(--m-group-text)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-group{font-size:12px;font-weight:600}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#m155eff__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-fill:#f8f9fa;--m-group-stroke:#747775;--m-group-hdr:#f4f4f4;--m-group-text:#1f1f1f;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#m155eff__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-fill:#2d2e30;--m-group-stroke:#8e918f;--m-group-hdr:#292929;--m-group-text:#e3e3e3;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#m155eff__root .m-node .flowchart-divider,#m155eff__root .m-group .flowchart-divider{fill:none;stroke:var(--m-node-stroke);stroke-width:1px}#m155eff__root .m-group&gt;.m-shape{stroke:none}#m155eff__root .m-group&gt;.m-header{fill:var(--m-group-hdr);stroke:none}#m155eff__root .m-label.flowchart-subgraph-title{fill:var(--m-text-sec);font-size:12px;font-weight:600}</style>
+  <g class="mercat mercat-flowchart" transform="translate(-30.94, 10.74)">
+    <defs>
+      <marker id="m155eff__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node m-group" id="m155eff__group__Users" data-role="container">
+      <rect x="45.94" y="4.26" width="207.78" height="440.94" rx="6" ry="6" class="m-shape"/>
+      <path d="M 45.94 10.26 Q 45.94 4.26, 51.94 4.26 L 247.72 4.26 Q 253.72 4.26, 253.72 10.26 L 253.72 32.26 L 45.94 32.26 Z" class="m-header"/>
+      <line x1="45.94" y1="32.26" x2="253.72" y2="32.26" class="flowchart-divider"/>
+      <rect x="45.94" y="4.26" width="207.78" height="440.94" rx="6" ry="6" class="m-frame"/>
+      <text x="57.94" y="18.26" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Provisioned Identities</text>
+    </g>
+    <g class="m-node m-group" id="m155eff__group__Groups" data-role="container">
+      <rect x="374.74" y="98.06" width="262.82" height="215.6" rx="6" ry="6" class="m-shape"/>
+      <path d="M 374.74 104.06 Q 374.74 98.06, 380.74 98.06 L 631.55 98.06 Q 637.55 98.06, 637.55 104.06 L 637.55 126.06 L 374.74 126.06 Z" class="m-header"/>
+      <line x1="374.74" y1="126.06" x2="637.55" y2="126.06" class="flowchart-divider"/>
+      <rect x="374.74" y="98.06" width="262.82" height="215.6" rx="6" ry="6" class="m-frame"/>
+      <text x="386.74" y="112.06" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Microsoft Entra ID Groups</text>
+    </g>
+    <g class="m-node m-group" id="m155eff__group__Controls" data-role="container">
+      <rect x="369.66" y="457.2" width="612.46" height="258.7" rx="6" ry="6" class="m-shape"/>
+      <path d="M 369.66 463.2 Q 369.66 457.2, 375.66 457.2 L 976.12 457.2 Q 982.12 457.2, 982.12 463.2 L 982.12 485.2 L 369.66 485.2 Z" class="m-header"/>
+      <line x1="369.66" y1="485.2" x2="982.12" y2="485.2" class="flowchart-divider"/>
+      <rect x="369.66" y="457.2" width="612.46" height="258.7" rx="6" ry="6" class="m-frame"/>
+      <text x="381.66" y="471.2" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Automated Entitlements &amp; Security</text>
+    </g>
+    <g class="m-node m-edge" id="m155eff__edge__Alice__Dyn_5fIT__0" data-role="connector">
+      <path d="M 211.31 79.16 L 259.66 79.16 Q 265.66 79.16, 265.66 85.16 L 265.66 160.69 Q 265.66 166.69, 271.66 166.69 L 393.39 166.69" class="m-path" marker-end="url(#m155eff__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m155eff__edge__Charlie__Dyn_5fIT__0" data-role="connector">
+      <path d="M 211.31 179.24 L 393.39 179.24" class="m-path" marker-end="url(#m155eff__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m155eff__edge__Bob__Ass_5fFin__0" data-role="connector">
+      <path d="M 229.66 266.76 L 432.95 266.76" class="m-path" marker-end="url(#m155eff__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m155eff__edge__Dyn_5fIT__Lic__0" data-role="connector">
+      <path d="M 617.55 166.69 L 686.26 166.69 Q 692.26 166.69, 692.26 172.69 L 692.26 517.65 Q 692.26 523.65, 698.26 523.65 L 728.55 523.65" class="m-path" marker-end="url(#m155eff__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m155eff__edge__Dyn_5fIT__SSPR__0" data-role="connector">
+      <path d="M 617.55 179.24 L 656.63 179.24 Q 662.63 179.24, 662.63 185.24 L 662.63 594.55 Q 662.63 600.55, 668.63 600.55 L 701.28 600.55" class="m-path" marker-end="url(#m155eff__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m155eff__edge__Ass_5fFin__RBAC_5fFin__0" data-role="connector">
+      <path d="M 578 266.76 L 646.72 266.76 Q 652.72 266.76, 652.72 272.76 L 652.72 671.45 Q 652.72 677.45, 658.72 677.45 L 713.47 677.45" class="m-path" marker-end="url(#m155eff__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m155eff__edge__Guest__B2B__0" data-role="connector">
+      <path d="M 215.29 398.3 L 259.66 398.3 Q 265.66 398.3, 265.66 404.3 L 265.66 526.1 Q 265.66 532.1, 271.66 532.1 L 388.31 532.1" class="m-path" marker-end="url(#m155eff__mk-arrow)"/>
+    </g>
+    <g class="m-node m-node--rect" id="m155eff__node__Alice" data-role="vertex">
+      <rect x="88.36" y="52.26" width="122.95" height="53.8" class="m-shape"/>
+      <text x="149.83" y="79.16" class="m-label t-label" text-anchor="middle"><tspan x="149.83" dy="-8.45px">Alice</tspan><tspan x="149.83" dy="16.9px">Department: IT</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m155eff__node__Charlie" data-role="vertex">
+      <rect x="88.36" y="146.06" width="122.95" height="53.8" class="m-shape"/>
+      <text x="149.83" y="172.96" class="m-label t-label" text-anchor="middle"><tspan x="149.83" dy="-8.45px">Charlie</tspan><tspan x="149.83" dy="16.9px">Department: IT</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m155eff__node__Bob" data-role="vertex">
+      <rect x="70" y="239.86" width="159.66" height="53.8" class="m-shape"/>
+      <text x="149.83" y="266.76" class="m-label t-label" text-anchor="middle"><tspan x="149.83" dy="-8.45px">Bob</tspan><tspan x="149.83" dy="16.9px">Department: Finance</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m155eff__node__Guest" data-role="vertex">
+      <rect x="84.37" y="371.4" width="130.92" height="53.8" class="m-shape"/>
+      <text x="149.83" y="398.3" class="m-label t-label" text-anchor="middle"><tspan x="149.83" dy="-8.45px">External Auditor</tspan><tspan x="149.83" dy="16.9px">(B2B Guest)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m155eff__node__Dyn_5fIT" data-role="vertex">
+      <rect x="394.74" y="146.06" width="222.82" height="53.8" class="m-shape"/>
+      <text x="506.15" y="172.96" class="m-label t-label" text-anchor="middle"><tspan x="506.15" dy="-8.45px">SG-IT-Dynamic</tspan><tspan x="506.15" dy="16.9px">Rule: (user.department -eq 'IT')</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m155eff__node__Ass_5fFin" data-role="vertex">
+      <rect x="434.3" y="239.86" width="143.7" height="53.8" class="m-shape"/>
+      <text x="506.15" y="266.76" class="m-label t-label" text-anchor="middle"><tspan x="506.15" dy="-8.45px">SG-Finance-Team</tspan><tspan x="506.15" dy="16.9px">(Assigned Group)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m155eff__node__B2B" data-role="vertex">
+      <rect x="389.66" y="505.2" width="232.97" height="53.8" class="m-shape"/>
+      <text x="506.15" y="532.1" class="m-label t-label" text-anchor="middle"><tspan x="506.15" dy="-8.45px">Restricted Guest Collaboration</tspan><tspan x="506.15" dy="16.9px">(Directory Enumeration Blocked)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m155eff__node__Lic" data-role="vertex">
+      <rect x="729.9" y="505.2" width="204.95" height="36.9" class="m-shape"/>
+      <text x="832.38" y="523.65" class="m-label t-label" text-anchor="middle">Entra ID P2 Group Licensing</text>
+    </g>
+    <g class="m-node m-node--rect" id="m155eff__node__SSPR" data-role="vertex">
+      <rect x="702.63" y="582.1" width="259.49" height="36.9" class="m-shape"/>
+      <text x="832.38" y="600.55" class="m-label t-label" text-anchor="middle">Self-Service Password Reset (SSPR)</text>
+    </g>
+    <g class="m-node m-node--rect" id="m155eff__node__RBAC_5fFin" data-role="vertex">
+      <rect x="714.82" y="659" width="235.11" height="36.9" class="m-shape"/>
+      <text x="832.38" y="677.45" class="m-label t-label" text-anchor="middle">Contributor on RG-FINACE-Prod</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="257.72" y="111.77" width="75.26" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="295.35" y="122.92" class="m-label t-edge" text-anchor="middle">Auto-Joined</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="265.39" y="169.69" width="75.26" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="303.02" y="180.84" class="m-label t-edge" text-anchor="middle">Auto-Joined</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="302.51" y="255.61" width="58.95" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="331.98" y="266.76" class="m-label t-edge" text-anchor="middle">Assigned</text>
+    </g>
+  </g>
+</svg>
